@@ -29,7 +29,7 @@ while(*p != '\0'&& *p !='\n') {
 }
 *q='\0';
 }
-void concat(char dtr[], char str[]) { // without pointers
+void concat(char dtr[], char str[]) {
     int i = length(dtr);
     int j = 0;
     while(str[j] != '\0' && str[j] != '\n') {
