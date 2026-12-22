@@ -4,14 +4,14 @@ struct node {
     int data;
     struct node *next;
 };
-void traversal(struct node *head) {
+void traversal(struct node * head) {
     if(head==NULL) printf("The linked list is empty");
-    struct node *ptr=NULL;
+    struct node *ptr;
     ptr=head;
     while(ptr!=NULL) {
         printf("%d ", ptr->data);
         ptr=ptr->next;
-    }
+    } 
 }
 void insert_at_end(struct node *head, int data) {
     struct node *ptr, *temp;
